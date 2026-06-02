@@ -1,0 +1,5 @@
+services:
+  credit-risk-app:
+    build: .
+    ports:
+      - "8501:8501"
